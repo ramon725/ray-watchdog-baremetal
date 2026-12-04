@@ -1,5 +1,0 @@
-OK worker_events.csv <- 192.168.2.19:/tmp/e_worker_events.csv
-OK ray-watchdog.log <- 192.168.2.19:/tmp/ray-watchdog.log
-OK gcs_events.csv <- 192.168.2.11:/tmp/e_gcs_events.csv
-OK gcs_server.err.tail
-OK gcs_server.out.tail

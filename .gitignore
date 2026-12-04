@@ -13,7 +13,10 @@ venv/
 .DS_Store
 Thumbs.db
 
-# Large raw concatenations (segmented forms are tracked instead)
-data/**/gcs_events.csv
-data/**/worker_events.csv
-data/**/*.tar.gz
+# Unpacked data (regenerated from data/data-*.zip; see README)
+data/E1/
+data/E2-T3/
+data/E2-head/
+data/E3/
+data/obs-E2/
+data/manifests/

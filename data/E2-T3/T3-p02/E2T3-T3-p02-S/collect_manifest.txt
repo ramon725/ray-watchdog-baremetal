@@ -1,4 +1,0 @@
-OK worker_events.csv <- 192.168.2.20:/tmp/e_worker_events.csv
-OK ray-watchdog.log <- 192.168.2.20:/tmp/ray-watchdog.log
-OK gcs_events.csv <- 192.168.2.11:/tmp/e_gcs_events.csv
-OK journal_baseline.txt（sudo 回执见文件头）

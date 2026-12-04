@@ -26,13 +26,26 @@ code/
   pack_incremental.sh           segmented retrieval of large GCS event streams
   unpack_incremental.py         hash-chained reassembly and verification of the segments
 data/
-  E1/           24 rounds  (baseline vs watchdog, two worker hosts)
-  E2-T3/        16 rounds  (T3 supervisor x scenario, n=8 per cell)
-  E2-head/      16 rounds  (head-side replication)
-  E3/           15 rounds  (nine-worker outage, three tiers)
-  obs-E2/       observability blind-zone simulation
-  manifests/    per-round collection manifests and transfer receipts
+  data-E1.zip           24 rounds  (baseline vs watchdog, two worker hosts)
+  data-E2-T3.zip        16 rounds  (T3 supervisor x scenario, n=8 per cell)
+  data-E2-head.zip      16 rounds  (head-side replication)
+  data-E3.zip           15 rounds  (nine-worker outage, three tiers)
+  data-obs-E2.zip       observability blind-zone simulation
+  data-manifests.zip    per-round collection manifests and transfer receipts
 ```
+
+The data are distributed as six archives rather than as loose directories, so
+that the whole repository can be uploaded through a browser in one pass (the
+GitHub web uploader accepts at most 100 files per commit and 25 MiB per file;
+the loose tree is 1624 files). Unpack them in place before use:
+
+```bash
+cd data
+for f in data-*.zip; do unzip -q "$f"; done
+```
+
+This recreates `data/E1/`, `data/E2-T3/`, `data/E2-head/`, `data/E3/`,
+`data/obs-E2/` and `data/manifests/` with the original paths intact.
 
 Round directories contain the raw evidence (`marks.csv`, `session.log`, `phases.log`, `pre_*.txt`, `worker_events.csv.seg`, `gcs_events.csv.seg`) and the derived analysis (`analysis/main-analyzed.csv`, `analysis/events.json`, `analysis/report.md`).
 

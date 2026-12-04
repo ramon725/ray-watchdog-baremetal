@@ -1,8 +1,0 @@
-Script started on 2026-11-30 11:34:51+08:00 [COMMAND="bash /home/dhadmin/cc-exp-20261122/scripts/run_round.sh E2-T3 T3 E2T3-T3-p06-W T3-p06 W 192.168.2.19" TERM="xterm" TTY="/dev/pts/3" COLUMNS="-1" LINES="-1"]
-===MARK inject 1796009693.123225419===
-pkill_rc=0
-===MARK inject_ack 1796009693.142451647===
-== 收卷完成: /home/dhadmin/cc-exp-20261122/data/E2-T3/T3-p06/E2T3-T3-p06-W （outcome=COLLECTED）==
-轮后必做: 全池稳定确认 45 s + 冷却 >=60 s 再开下一轮；E1-C/D 核对 ufw 规则已恢复。
-
-Script done on 2026-11-30 11:39:07+08:00 [COMMAND_EXIT_CODE="0"]
