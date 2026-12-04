@@ -25,6 +25,26 @@ code/
   analyze_round.py              per-round analysis: parse marks, align clocks, emit main-analyzed.csv
   pack_incremental.sh           segmented retrieval of large GCS event streams
   unpack_incremental.py         hash-chained reassembly and verification of the segments
+  figures/
+    figcommon.py                shared style, output paths, data paths
+    fig1.py ... fig5.py         figures 1-5 (rejoin curves, failure loop, detect phase, CDF)
+    fig6_cc.py                  figure 6, E1 replication + blind-zone simulation
+    fig7_cc.py                  figure 7, E2 baseline comparison + E3 outage replication
+```
+
+`code/figures/` regenerates every figure in the paper from the unpacked data. Run
+`unzip` on `data/data-*.zip` first, then:
+
+```bash
+cd code/figures
+python fig1.py          # ... and fig2.py through fig7_cc.py
+```
+
+Output lands in `figures/out/`. Requirements: `matplotlib` and `numpy`; the
+remaining scripts use the standard library only, except `analyze_round.py`,
+which also uses `pandas`. Regenerating figures 4 and 5 additionally needs
+`data/t3_trials.csv`, which is shipped alongside the archives.
+
 data/
   data-E1.zip           24 rounds  (baseline vs watchdog, two worker hosts)
   data-E2-T3.zip        16 rounds  (T3 supervisor x scenario, n=8 per cell)
@@ -32,6 +52,7 @@ data/
   data-E3.zip           15 rounds  (nine-worker outage, three tiers)
   data-obs-E2.zip       observability blind-zone simulation
   data-manifests.zip    per-round collection manifests and transfer receipts
+  t3_trials.csv         P2-T3 trial table (inputs to figures 4 and 5)
 ```
 
 The data are distributed as six archives rather than as loose directories, so
