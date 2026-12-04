@@ -1,0 +1,43 @@
+Status: active
+
+     To                         Action      From
+     --                         ------      ----
+[ 1] 22/tcp                     ALLOW IN    Anywhere                  
+[ 2] 6379/tcp                   ALLOW IN    192.168.2.0/24            
+[ 3] 8265/tcp                   ALLOW IN    192.168.2.0/24            
+[ 4] 10001/tcp                  ALLOW IN    192.168.2.0/24            
+[ 5] 6380:6383/tcp              ALLOW IN    192.168.2.0/24            
+[ 6] 19999                      ALLOW IN    192.168.2.0/24             # Netdata
+[ 7] 3010                       ALLOW IN    192.168.2.0/24             # Semaphore
+[ 8] 80                         ALLOW IN    192.168.2.0/24             # BackupPC
+[ 9] 3000                       ALLOW IN    192.168.2.0/24             # Gitea
+[10] 2222/tcp                   ALLOW IN    192.168.2.0/24             # Gitea-SSH
+[11] 8000                       ALLOW IN    192.168.2.0/24             # vLLM
+[12] Anywhere                   ALLOW IN    10.66.0.0/24              
+[13] Anywhere                   ALLOW IN    192.168.2.0/24            
+[14] 22/tcp (v6)                ALLOW IN    Anywhere (v6)             
+
+---verbose---
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), disabled (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     ALLOW IN    Anywhere                  
+6379/tcp                   ALLOW IN    192.168.2.0/24            
+8265/tcp                   ALLOW IN    192.168.2.0/24            
+10001/tcp                  ALLOW IN    192.168.2.0/24            
+6380:6383/tcp              ALLOW IN    192.168.2.0/24            
+19999                      ALLOW IN    192.168.2.0/24             # Netdata
+3010                       ALLOW IN    192.168.2.0/24             # Semaphore
+80                         ALLOW IN    192.168.2.0/24             # BackupPC
+3000                       ALLOW IN    192.168.2.0/24             # Gitea
+2222/tcp                   ALLOW IN    192.168.2.0/24             # Gitea-SSH
+8000                       ALLOW IN    192.168.2.0/24             # vLLM
+Anywhere                   ALLOW IN    10.66.0.0/24              
+Anywhere                   ALLOW IN    192.168.2.0/24            
+22/tcp (v6)                ALLOW IN    Anywhere (v6)             
+
+Connection to 192.168.2.20 closed.

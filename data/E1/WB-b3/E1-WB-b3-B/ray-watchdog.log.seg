@@ -1,0 +1,7 @@
+[2026年 11月 27日 星期五 16:37:25 CST] init: raylet absent -> start
+2026-11-27 16:37:26,444	INFO scripts.py:1234 -- [37mLocal node IP[39m: [1m192.168.2.19[22m
+2026-11-27 16:37:27,630	SUCC scripts.py:1250 -- [32m--------------------[39m
+2026-11-27 16:37:27,630	SUCC scripts.py:1251 -- [32mRay runtime started.[39m
+2026-11-27 16:37:27,630	SUCC scripts.py:1252 -- [32m--------------------[39m
+2026-11-27 16:37:27,630	INFO scripts.py:1254 -- To terminate the Ray runtime, run
+2026-11-27 16:37:27,630	INFO scripts.py:1255 -- [1m  ray stop[22m

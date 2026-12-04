@@ -1,0 +1,14 @@
+run_id=E3-e13
+block_id=w45
+experiment=E3
+condition=45
+supervisor=W
+worker_ip=192.168.2.20
+head_ip=192.168.2.11
+pre_epoch=1796038045
+t0_label=stop_ack_remote
+e1_obs=120
+e1_recobs=240
+e2_obs=240
+aborted=0
+force=0

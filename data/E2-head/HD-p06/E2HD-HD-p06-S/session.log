@@ -1,0 +1,10 @@
+Script started on 2026-11-30 16:10:35+08:00 [COMMAND="bash /home/dhadmin/cc-exp-20261122/scripts/run_round.sh E2-head HEAD E2HD-HD-p06-S HD-p06 S 192.168.2.19" TERM="xterm" TTY="/dev/pts/3" COLUMNS="-1" LINES="-1"]
+PRE_SESSION=/tmp/ray/session_2026-11-30_15-53-35_027373_2153174
+===MARK inject 1796026237.228902182===
+===MARK inject_ack 1796026248.009586479===
+POST_SESSION=/tmp/ray/session_2026-11-30_16-10-45_626390_2157619
+Connection to 192.168.2.11 closed.
+== 收卷完成: /home/dhadmin/cc-exp-20261122/data/E2-head/HD-p06/E2HD-HD-p06-S （outcome=COLLECTED）==
+轮后必做: 全池稳定确认 45 s + 冷却 >=60 s 再开下一轮；E1-C/D 核对 ufw 规则已恢复。
+
+Script done on 2026-11-30 16:15:03+08:00 [COMMAND_EXIT_CODE="0"]

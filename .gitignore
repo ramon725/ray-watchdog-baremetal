@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Analysis scratch
+*.tmp
+*.bak
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large raw concatenations (segmented forms are tracked instead)
+data/**/gcs_events.csv
+data/**/worker_events.csv
+data/**/*.tar.gz

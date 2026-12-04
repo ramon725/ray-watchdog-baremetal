@@ -1,0 +1,84 @@
+[2026年 11月 30日 星期一 15:02:13 CST] loop: raylet dead -> clean restart
+2026-11-30 15:02:16,568	INFO scripts.py:1234 -- [37mLocal node IP[39m: [1m192.168.2.17[22m
+2026-11-30 15:02:17,766	SUCC scripts.py:1250 -- [32m--------------------[39m
+2026-11-30 15:02:17,767	SUCC scripts.py:1251 -- [32mRay runtime started.[39m
+2026-11-30 15:02:17,767	SUCC scripts.py:1252 -- [32m--------------------[39m
+2026-11-30 15:02:17,767	INFO scripts.py:1254 -- To terminate the Ray runtime, run
+2026-11-30 15:02:17,767	INFO scripts.py:1255 -- [1m  ray stop[22m
+[2026年 11月 30日 星期一 15:19:19 CST] loop: raylet dead -> clean restart
+2026-11-30 15:19:22,932	INFO scripts.py:1234 -- [37mLocal node IP[39m: [1m192.168.2.17[22m
+2026-11-30 15:19:24,116	SUCC scripts.py:1250 -- [32m--------------------[39m
+2026-11-30 15:19:24,116	SUCC scripts.py:1251 -- [32mRay runtime started.[39m
+2026-11-30 15:19:24,116	SUCC scripts.py:1252 -- [32m--------------------[39m
+2026-11-30 15:19:24,116	INFO scripts.py:1254 -- To terminate the Ray runtime, run
+2026-11-30 15:19:24,116	INFO scripts.py:1255 -- [1m  ray stop[22m
+[2026年 11月 30日 星期一 15:36:25 CST] loop: raylet dead -> clean restart
+2026-11-30 15:36:29,307	INFO scripts.py:1234 -- [37mLocal node IP[39m: [1m192.168.2.17[22m
+2026-11-30 15:36:30,487	SUCC scripts.py:1250 -- [32m--------------------[39m
+2026-11-30 15:36:30,487	SUCC scripts.py:1251 -- [32mRay runtime started.[39m
+2026-11-30 15:36:30,487	SUCC scripts.py:1252 -- [32m--------------------[39m
+2026-11-30 15:36:30,487	INFO scripts.py:1254 -- To terminate the Ray runtime, run
+2026-11-30 15:36:30,487	INFO scripts.py:1255 -- [1m  ray stop[22m
+[2026年 11月 30日 星期一 15:53:47 CST] loop: raylet dead -> clean restart
+2026-11-30 15:53:50,691	INFO scripts.py:1234 -- [37mLocal node IP[39m: [1m192.168.2.17[22m
+2026-11-30 15:53:51,886	SUCC scripts.py:1250 -- [32m--------------------[39m
+2026-11-30 15:53:51,886	SUCC scripts.py:1251 -- [32mRay runtime started.[39m
+2026-11-30 15:53:51,886	SUCC scripts.py:1252 -- [32m--------------------[39m
+2026-11-30 15:53:51,887	INFO scripts.py:1254 -- To terminate the Ray runtime, run
+2026-11-30 15:53:51,887	INFO scripts.py:1255 -- [1m  ray stop[22m
+[2026年 11月 30日 星期一 16:10:53 CST] loop: raylet dead -> clean restart
+2026-11-30 16:10:57,048	INFO scripts.py:1234 -- [37mLocal node IP[39m: [1m192.168.2.17[22m
+2026-11-30 16:10:58,238	SUCC scripts.py:1250 -- [32m--------------------[39m
+2026-11-30 16:10:58,238	SUCC scripts.py:1251 -- [32mRay runtime started.[39m
+2026-11-30 16:10:58,238	SUCC scripts.py:1252 -- [32m--------------------[39m
+2026-11-30 16:10:58,238	INFO scripts.py:1254 -- To terminate the Ray runtime, run
+2026-11-30 16:10:58,238	INFO scripts.py:1255 -- [1m  ray stop[22m
+[2026年 11月 30日 星期一 16:28:14 CST] loop: raylet dead -> clean restart
+2026-11-30 16:28:18,457	INFO scripts.py:1234 -- [37mLocal node IP[39m: [1m192.168.2.17[22m
+2026-11-30 16:28:19,650	SUCC scripts.py:1250 -- [32m--------------------[39m
+2026-11-30 16:28:19,650	SUCC scripts.py:1251 -- [32mRay runtime started.[39m
+2026-11-30 16:28:19,650	SUCC scripts.py:1252 -- [32m--------------------[39m
+2026-11-30 16:28:19,650	INFO scripts.py:1254 -- To terminate the Ray runtime, run
+2026-11-30 16:28:19,650	INFO scripts.py:1255 -- [1m  ray stop[22m
+[2026年 11月 30日 星期一 16:45:21 CST] loop: raylet dead -> clean restart
+2026-11-30 16:45:24,761	INFO scripts.py:1234 -- [37mLocal node IP[39m: [1m192.168.2.17[22m
+2026-11-30 16:45:25,956	SUCC scripts.py:1250 -- [32m--------------------[39m
+2026-11-30 16:45:25,957	SUCC scripts.py:1251 -- [32mRay runtime started.[39m
+2026-11-30 16:45:25,957	SUCC scripts.py:1252 -- [32m--------------------[39m
+2026-11-30 16:45:25,957	INFO scripts.py:1254 -- To terminate the Ray runtime, run
+2026-11-30 16:45:25,957	INFO scripts.py:1255 -- [1m  ray stop[22m
+[2026年 11月 30日 星期一 17:02:27 CST] loop: raylet dead -> clean restart
+2026-11-30 17:02:31,108	INFO scripts.py:1234 -- [37mLocal node IP[39m: [1m192.168.2.17[22m
+2026-11-30 17:02:32,298	SUCC scripts.py:1250 -- [32m--------------------[39m
+2026-11-30 17:02:32,298	SUCC scripts.py:1251 -- [32mRay runtime started.[39m
+2026-11-30 17:02:32,298	SUCC scripts.py:1252 -- [32m--------------------[39m
+2026-11-30 17:02:32,298	INFO scripts.py:1254 -- To terminate the Ray runtime, run
+2026-11-30 17:02:32,298	INFO scripts.py:1255 -- [1m  ray stop[22m
+[2026年 11月 30日 星期一 17:19:33 CST] loop: raylet dead -> clean restart
+2026-11-30 17:19:37,430	INFO scripts.py:1234 -- [37mLocal node IP[39m: [1m192.168.2.17[22m
+2026-11-30 17:19:38,621	SUCC scripts.py:1250 -- [32m--------------------[39m
+2026-11-30 17:19:38,622	SUCC scripts.py:1251 -- [32mRay runtime started.[39m
+2026-11-30 17:19:38,622	SUCC scripts.py:1252 -- [32m--------------------[39m
+2026-11-30 17:19:38,622	INFO scripts.py:1254 -- To terminate the Ray runtime, run
+2026-11-30 17:19:38,622	INFO scripts.py:1255 -- [1m  ray stop[22m
+[2026年 11月 30日 星期一 17:36:40 CST] loop: raylet dead -> clean restart
+2026-11-30 17:36:43,793	INFO scripts.py:1234 -- [37mLocal node IP[39m: [1m192.168.2.17[22m
+2026-11-30 17:36:44,985	SUCC scripts.py:1250 -- [32m--------------------[39m
+2026-11-30 17:36:44,986	SUCC scripts.py:1251 -- [32mRay runtime started.[39m
+2026-11-30 17:36:44,986	SUCC scripts.py:1252 -- [32m--------------------[39m
+2026-11-30 17:36:44,986	INFO scripts.py:1254 -- To terminate the Ray runtime, run
+2026-11-30 17:36:44,986	INFO scripts.py:1255 -- [1m  ray stop[22m
+[2026年 11月 30日 星期一 17:53:46 CST] loop: raylet dead -> clean restart
+2026-11-30 17:53:50,158	INFO scripts.py:1234 -- [37mLocal node IP[39m: [1m192.168.2.17[22m
+2026-11-30 17:53:51,348	SUCC scripts.py:1250 -- [32m--------------------[39m
+2026-11-30 17:53:51,348	SUCC scripts.py:1251 -- [32mRay runtime started.[39m
+2026-11-30 17:53:51,348	SUCC scripts.py:1252 -- [32m--------------------[39m
+2026-11-30 17:53:51,348	INFO scripts.py:1254 -- To terminate the Ray runtime, run
+2026-11-30 17:53:51,349	INFO scripts.py:1255 -- [1m  ray stop[22m
+[2026年 11月 30日 星期一 17:57:06 CST] loop: raylet dead -> clean restart
+2026-11-30 17:57:10,354	INFO scripts.py:1234 -- [37mLocal node IP[39m: [1m192.168.2.17[22m
+2026-11-30 17:57:11,542	SUCC scripts.py:1250 -- [32m--------------------[39m
+2026-11-30 17:57:11,542	SUCC scripts.py:1251 -- [32mRay runtime started.[39m
+2026-11-30 17:57:11,542	SUCC scripts.py:1252 -- [32m--------------------[39m
+2026-11-30 17:57:11,542	INFO scripts.py:1254 -- To terminate the Ray runtime, run
+2026-11-30 17:57:11,542	INFO scripts.py:1255 -- [1m  ray stop[22m

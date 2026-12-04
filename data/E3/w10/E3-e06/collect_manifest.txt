@@ -1,0 +1,30 @@
+OK gcs_events.csv <- 192.168.2.11:/tmp/e_gcs_events.csv
+OK journal_head.txt（sudo 回执见文件头）
+OK gcs_loop.out <- 192.168.2.11:/tmp/e_gcs_loop.out
+OK w12/worker_events.csv <- 192.168.2.12:/tmp/e_worker_events.csv
+OK w12/ray-watchdog.log <- 192.168.2.12:/tmp/ray-watchdog.log
+OK w12/identity.txt
+OK w13/worker_events.csv <- 192.168.2.13:/tmp/e_worker_events.csv
+OK w13/ray-watchdog.log <- 192.168.2.13:/tmp/ray-watchdog.log
+OK w13/identity.txt
+OK w14/worker_events.csv <- 192.168.2.14:/tmp/e_worker_events.csv
+OK w14/ray-watchdog.log <- 192.168.2.14:/tmp/ray-watchdog.log
+OK w14/identity.txt
+OK w15/worker_events.csv <- 192.168.2.15:/tmp/e_worker_events.csv
+OK w15/ray-watchdog.log <- 192.168.2.15:/tmp/ray-watchdog.log
+OK w15/identity.txt
+OK w16/worker_events.csv <- 192.168.2.16:/tmp/e_worker_events.csv
+OK w16/ray-watchdog.log <- 192.168.2.16:/tmp/ray-watchdog.log
+OK w16/identity.txt
+OK w17/worker_events.csv <- 192.168.2.17:/tmp/e_worker_events.csv
+OK w17/ray-watchdog.log <- 192.168.2.17:/tmp/ray-watchdog.log
+OK w17/identity.txt
+OK w18/worker_events.csv <- 192.168.2.18:/tmp/e_worker_events.csv
+OK w18/ray-watchdog.log <- 192.168.2.18:/tmp/ray-watchdog.log
+OK w18/identity.txt
+OK w19/worker_events.csv <- 192.168.2.19:/tmp/e_worker_events.csv
+OK w19/ray-watchdog.log <- 192.168.2.19:/tmp/ray-watchdog.log
+OK w19/identity.txt
+OK w20/worker_events.csv <- 192.168.2.20:/tmp/e_worker_events.csv
+OK w20/ray-watchdog.log <- 192.168.2.20:/tmp/ray-watchdog.log
+OK w20/identity.txt

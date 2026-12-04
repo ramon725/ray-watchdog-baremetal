@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the accompanying article."
+title: "Watchdog-based self-healing for Ray clusters on bare-metal servers: reproduction package"
+abstract: "Watchdog implementation, systemd unit files, fault-injection and measurement harness, and per-trial data for all 71 experimental rounds reported in the accompanying Experience Report."
+type: software
+authors:
+  - family-names: Ma
+    given-names: Chen
+    orcid: "https://orcid.org/0009-0004-1388-1262"
+    email: ramon_ma@outlook.com
+    affiliation: "School of Humanities, Shanghai Normal University, Shanghai 200234, China"
+  - family-names: Wang
+    given-names: Zhaojiang
+    affiliation: "School of Humanities, Shanghai Normal University, Shanghai 200234, China; School of Artificial Intelligence, Huzhou Normal University, Huzhou 313000, China"
+  - family-names: Wu
+    given-names: Xiaping
+    affiliation: "School of Humanities, Shanghai Normal University, Shanghai 200234, China"
+  - family-names: Zhang
+    given-names: Mingxin
+    affiliation: "School of Humanities, Shanghai Normal University, Shanghai 200234, China"
+  - family-names: Zhou
+    given-names: Hai
+    affiliation: "School of Humanities, Shanghai Normal University, Shanghai 200234, China"
+  - family-names: Wang
+    given-names: Zongzhe
+    affiliation: "School of Humanities, Shanghai Normal University, Shanghai 200234, China"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-04"

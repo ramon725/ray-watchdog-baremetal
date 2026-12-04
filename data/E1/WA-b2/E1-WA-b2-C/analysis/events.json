@@ -1,0 +1,126 @@
+{
+ "meta": {
+  "run_id": "E1-WA-b2-C",
+  "block_id": "WA-b2",
+  "experiment": "E1",
+  "condition": "C",
+  "supervisor": "W",
+  "worker_ip": "192.168.2.20",
+  "head_ip": "192.168.2.11",
+  "pre_epoch": "1795762943",
+  "t0_label": "inject_ack_remote",
+  "e1_obs": "120",
+  "e1_recobs": "240",
+  "e2_obs": "240",
+  "aborted": "0",
+  "force": "0"
+ },
+ "marks": {
+  "pre_start": 1795762943.246681,
+  "pre_done": 1795762945.052791,
+  "inject_send": 1795762945.062665,
+  "inject_done": 1795762945.995395,
+  "release_send": 1795763066.0164216,
+  "obs_done": 1795763307.0577805,
+  "collect_start": 1795763307.0678313,
+  "collect_done": 1795763311.460447,
+  "inject_remote": 1795762945.7683368,
+  "inject_ack_remote": 1795762945.9645631,
+  "release_remote": 1795763066.2550132,
+  "release_ack_remote": 1795763067.0363472
+ },
+ "result": {
+  "t0": 1795762945.9645631,
+  "base": 1795762945.9645631,
+  "window_end": 1795763307.0577805,
+  "flags": [
+   "SCENARIO_NOT_REALIZED: C 窗内无判死且无新 NodeID（policy 不切断已建连接，零效应）"
+  ],
+  "addr": "192.168.2.20",
+  "nid_order": {
+   "7f9b56d971ceb0504460a52ba9984ccb3cbbbb0a33b4fc1cb543955e": 1795502861.052775,
+   "7c6894215bb4717c83521c00a3bba000125f6fa6ca0a3318bfe77e68": 1795503468.196149,
+   "a5ba74de4265f22f3dcb2bbce163d020c707686607edad72731ac00b": 1795503490.200748,
+   "1ffdafdc015a8ccb9042c8d4baa079b40871674ccbf0090aaa9884ed": 1795503509.204321,
+   "a7e74da0e9833b60f8d6c2072bdb5475805d53479cce4b6ffcbe2208": 1795511381.417366,
+   "0ae38204af0c3d995476c591da945dc43508333fa08853b3e5ba4e08": 1795511454.718227,
+   "82bac9da43621f86267f40a8a6ac080df9d07ced12a61a8f0f245420": 1795513453.189547,
+   "6483875ece46f8b48c9e9fc102bc8e85ea0e59b65880654cc6f640bf": 1795513488.198112,
+   "2096653f6d2d43d481198aacb76b9e35d1e4be289001be4bf3eaa5d2": 1795513523.20427,
+   "7c9184ef592b5533218d9d6d9651b890f4301b02002381d31deabc24": 1795513558.212998,
+   "f97f4709f3c486bdcc006fd576c44c51f741b07bbdc4a99e3d9699a9": 1795532104.418037,
+   "0f4dfe9d4bf38601f236ba175eeb8611f4b17f2c1e9eead55e0ffa2d": 1795532615.518282,
+   "e988bb9664b7723359019e26a05fccd1141ab1cb47a82af75d549480": 1795535591.246819,
+   "2c1478a95d000b17c3f2149e00af5acef767343caa68a60c4936d7fc": 1795585165.76093,
+   "7ddb209521b68e81614f06caedd994c939e41813e7bf2b0a5bf2b6eb": 1795610812.860219,
+   "76c6635db351c0900122cb584cebd2d1aa4510bcb12237700b17011f": 1795614612.915096,
+   "b39a742e5c0809ce96a73f8ddeb6d653233f9b3cce1bf556b71fd34a": 1795748641.030801
+  },
+  "old_node_id": "b39a742e5c0809ce96a73f8ddeb6d653233f9b3cce1bf556b71fd34a",
+  "pre_pids": [
+   "4142977"
+  ],
+  "t_detect": null,
+  "t_detect_src": "",
+  "t_detect_cross": null,
+  "t_proc": null,
+  "new_pids": [],
+  "t_join": null,
+  "first_join_node_id": null,
+  "t_head_down": null,
+  "t_head_ready": null,
+  "gaps_worker": [],
+  "gaps_gcs": [],
+  "gaps_gcs_expected": [],
+  "cutoff": 180,
+  "gcs_unavailable": null,
+  "pool_rejoin": [],
+  "no_rejoin": true,
+  "new_node_id": "b39a742e5c0809ce96a73f8ddeb6d653233f9b3cce1bf556b71fd34a",
+  "t_stable": 1795762991.850692,
+  "t_stable_confirm": 1795762991.850692,
+  "stable_info": {
+   "n_readings": 45,
+   "max_gap": 0.0,
+   "window_start": 1795762946.850692,
+   "confirm_at": 1795762991.850692,
+   "node_id": "b39a742e5c0809ce96a73f8ddeb6d653233f9b3cce1bf556b71fd34a"
+  }
+ },
+ "chain": [],
+ "episodes_all": [],
+ "sampling_miss": {
+  "definition": "候选，P-0 冻结；事件=新 NodeID 短暂 Alive 区间（未达 45s 稳定）；检出=采样窗内既见升又见降；总体=逐事件漏判率均值",
+  "per_event": [],
+  "summary": {
+   "online_only": {
+    "1": {
+     "n_events": 0,
+     "overall_miss_rate": null
+    },
+    "5": {
+     "n_events": 0,
+     "overall_miss_rate": null
+    },
+    "15": {
+     "n_events": 0,
+     "overall_miss_rate": null
+    }
+   },
+   "nodeid_continuity": {
+    "1": {
+     "n_events": 0,
+     "overall_miss_rate": null
+    },
+    "5": {
+     "n_events": 0,
+     "overall_miss_rate": null
+    },
+    "15": {
+     "n_events": 0,
+     "overall_miss_rate": null
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,35 @@
+Script started on 2026-11-27 15:18:03+08:00 [COMMAND="bash /home/dhadmin/cc-exp-20261122/scripts/run_round.sh E1 D E1-WA-b2-D WA-b2 W 192.168.2.20" TERM="xterm" TTY="/dev/pts/3" COLUMNS="-1" LINES="-1"]
+Logging enabled
+Rule deleted
+===MARK policy_delete 1795763886.232217768===
+===MARK inject 1795763886.237054406===
+===MARK inject_ack 1795763886.282947592===
+Connection to 192.168.2.20 closed.
+===MARK release 1795764006.543877394===
+Rule added
+Logging enabled
+Status: active
+
+     To                         Action      From
+     --                         ------      ----
+[ 1] 22/tcp                     ALLOW IN    Anywhere                  
+[ 2] 6379/tcp                   ALLOW IN    192.168.2.0/24            
+[ 3] 8265/tcp                   ALLOW IN    192.168.2.0/24            
+[ 4] 10001/tcp                  ALLOW IN    192.168.2.0/24            
+[ 5] 6380:6383/tcp              ALLOW IN    192.168.2.0/24            
+[ 6] 19999                      ALLOW IN    192.168.2.0/24             # Netdata
+[ 7] 3010                       ALLOW IN    192.168.2.0/24             # Semaphore
+[ 8] 80                         ALLOW IN    192.168.2.0/24             # BackupPC
+[ 9] 3000                       ALLOW IN    192.168.2.0/24             # Gitea
+[10] 2222/tcp                   ALLOW IN    192.168.2.0/24             # Gitea-SSH
+[11] 8000                       ALLOW IN    192.168.2.0/24             # vLLM
+[12] Anywhere                   ALLOW IN    10.66.0.0/24              
+[13] Anywhere                   ALLOW IN    192.168.2.0/24            
+[14] 22/tcp (v6)                ALLOW IN    Anywhere (v6)             
+
+===MARK release_ack 1795764007.318527866===
+Connection to 192.168.2.20 closed.
+== 收卷完成: /home/dhadmin/cc-exp-20261122/data/E1/WA-b2/E1-WA-b2-D （outcome=COLLECTED）==
+轮后必做: 全池稳定确认 45 s + 冷却 >=60 s 再开下一轮；E1-C/D 核对 ufw 规则已恢复。
+
+Script done on 2026-11-27 15:24:11+08:00 [COMMAND_EXIT_CODE="0"]

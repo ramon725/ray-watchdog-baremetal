@@ -1,0 +1,14 @@
+run_id=E1-WA-b1-C
+block_id=WA-b1
+experiment=E1
+condition=C
+supervisor=W
+worker_ip=192.168.2.20
+head_ip=192.168.2.11
+pre_epoch=1795765464
+t0_label=inject_ack_remote
+e1_obs=120
+e1_recobs=240
+e2_obs=240
+aborted=0
+force=0

@@ -1,0 +1,7 @@
+round	file	srckey	mode	offset	prev_sha256	seg_sha256	full_sha256	size
+E2-T3/T3-p01/E2T3-T3-p01-W	gcs_events.csv	192.168.2.11:/tmp/e_gcs_events.csv	full	0	-	-	b57adc6db8e8f38a004eac29c0005a5473a9db5e1d47aa6ad6e6c23eef3ac770	428174723
+E2-T3/T3-p01/E2T3-T3-p01-W	ray-watchdog.log	192.168.2.20:/tmp/ray-watchdog.log	full	0	-	-	6dbf8fad77e3ef4917adfe54d4ae587adf0f00fcf97d9bb998d074f5c8173a1a	21356
+E2-T3/T3-p01/E2T3-T3-p01-W	worker_events.csv	192.168.2.20:/tmp/e_worker_events.csv	full	0	-	-	17e41f3ab6f8dde1e0b942505d9fcbd59366b678c8d06b059d25980b3ed06697	16329981
+E2-T3/T3-p01/E2T3-T3-p01-S	gcs_events.csv	192.168.2.11:/tmp/e_gcs_events.csv	seg	428174723	b57adc6db8e8f38a004eac29c0005a5473a9db5e1d47aa6ad6e6c23eef3ac770	85ac711b434214206a508a5b98f5ee06d289739b4ad95590a1f8e0b8c1db1d09	ab2d12517b564caec338e9ad2b3c4d853c0bb356920afe0462fbb59fb2c1a082	432994350
+E2-T3/T3-p01/E2T3-T3-p01-S	ray-watchdog.log	192.168.2.20:/tmp/ray-watchdog.log	seg	21356	6dbf8fad77e3ef4917adfe54d4ae587adf0f00fcf97d9bb998d074f5c8173a1a	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	6dbf8fad77e3ef4917adfe54d4ae587adf0f00fcf97d9bb998d074f5c8173a1a	21356
+E2-T3/T3-p01/E2T3-T3-p01-S	worker_events.csv	192.168.2.20:/tmp/e_worker_events.csv	seg	16329981	17e41f3ab6f8dde1e0b942505d9fcbd59366b678c8d06b059d25980b3ed06697	fe73302f8ae2a6deea0f503bf9115ef06818a3a5315697aad9a6526ba93b2f03	5f4a090cde9b9b74b6dc831d186731ec57bacbcbc980a06857ac410338544476	16388942

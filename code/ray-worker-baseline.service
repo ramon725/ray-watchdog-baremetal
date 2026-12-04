@@ -1,0 +1,25 @@
+# ray-worker-baseline.service — E2 S 组（进程监督基线，无 watchdog）
+# 依据：archive-02 判读[C]段。以生产 ray-worker.service 为底（Type=simple/User=dhadmin/
+# Restart=always/RestartSec=5 逐字保留）；生产 unit 无 ExecStartPre/Environment（清理在
+# watchdog 脚本内部），故此处复刻脚本内部行为：stop --force + rm -rf /tmp/ray。
+# ExecStart 前台入口带生产启动参数（--num-cpus=0 --num-gpus=1 资源签名必须一致）+ --block。
+# NODE_IP 取法与 watchdog v3.1 相同：hostname -I 第一地址。
+# 预试必验（SOP §4.2-3）：pkill -9 -x raylet 后 systemd 是否观察到主进程退出并重启；
+# 若 --block 不随 raylet 退出，换实际等价前台入口并记录后再冻结。
+
+[Unit]
+Description=Ray Worker Baseline (systemd supervision, no watchdog)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=dhadmin
+ExecStartPre=/bin/sh -c '/home/dhadmin/cluster-env/bin/ray stop --force || true'
+ExecStartPre=/bin/sh -c 'rm -rf /tmp/ray || true'
+ExecStart=/bin/sh -c 'exec /home/dhadmin/cluster-env/bin/ray start --address=192.168.2.11:6379 --num-cpus=0 --num-gpus=1 --node-ip-address=$(hostname -I | cut -d " " -f1) --block'
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

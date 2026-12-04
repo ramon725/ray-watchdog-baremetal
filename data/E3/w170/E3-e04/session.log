@@ -1,0 +1,11 @@
+Script started on 2026-11-30 18:16:45+08:00 [COMMAND="bash /home/dhadmin/cc-exp-20261122/scripts/run_round.sh E3 170 E3-e04 w170 W 192.168.2.20" TERM="xterm" TTY="/dev/pts/2" COLUMNS="-1" LINES="-1"]
+===MARK inject 1796033807.567752848===
+===MARK stop_ack 1796033814.410064824===
+Connection to 192.168.2.11 closed.
+===MARK start_send 1796033984.653229983===
+===MARK start_ack 1796033988.588837808===
+Connection to 192.168.2.11 closed.
+== 收卷完成: /home/dhadmin/cc-exp-20261122/data/E3/w170/E3-e04 （outcome=COLLECTED）==
+轮后必做: 全池稳定确认 45 s + 冷却 >=60 s 再开下一轮；E1-C/D 核对 ufw 规则已恢复。
+
+Script done on 2026-11-30 18:24:11+08:00 [COMMAND_EXIT_CODE="0"]

@@ -1,0 +1,20 @@
+== E2-SCHEME E2T3-T3-p03-S ip=192.168.2.20 want=S obs=10min 2026-11-30T05:24:27Z ==
+failed
+active
+Removed '/etc/systemd/system/multi-user.target.wants/ray-worker.service'.
+Connection to 192.168.2.20 closed.
+Connection to 192.168.2.20 closed.
+Connection to 192.168.2.20 closed.
+Created symlink '/etc/systemd/system/multi-user.target.wants/ray-worker-baseline.service' -> '/etc/systemd/system/ray-worker-baseline.service'.
+Connection to 192.168.2.20 closed.
+SCHEME_SWITCHED S
+e01af789a0bfea1a5e56446ce002befd8b9fea15a480bc2e067ef5f7d90e230d  /etc/systemd/system/ray-worker-baseline.service
+active
+inactive
+S_VERIFY_OK
+POOL_OK 1796016277.594604402
+SETTLE 45 s
+===MARK obs_begin 1796016323.112979355
+===MARK obs_end 1796016923.133970976
+OBS_SUMMARY label=E2T3-T3-p03-S ip=192.168.2.20 scheme=S dur_s=600.021 watchdog_loop_new=0 worker_bytes_delta=35721 unit_restart_markers=0
+== OBS_DONE E2T3-T3-p03-S ==

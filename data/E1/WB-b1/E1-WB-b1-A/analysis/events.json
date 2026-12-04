@@ -1,0 +1,112 @@
+{
+ "meta": {
+  "run_id": "E1-WB-b1-A",
+  "block_id": "WB-b1",
+  "experiment": "E1",
+  "condition": "A",
+  "supervisor": "W",
+  "worker_ip": "192.168.2.19",
+  "head_ip": "192.168.2.11",
+  "pre_epoch": "1795761194",
+  "t0_label": "inject_ack_remote",
+  "e1_obs": "120",
+  "e1_recobs": "240",
+  "e2_obs": "240",
+  "aborted": "0",
+  "force": "0"
+ },
+ "marks": {
+  "pre_start": 1795761194.5210595,
+  "pre_done": 1795761196.2948103,
+  "inject_send": 1795761196.3057945,
+  "inject_done": 1795761198.226879,
+  "obs_done": 1795761318.243411,
+  "collect_start": 1795761318.254055,
+  "collect_done": 1795761322.6231298,
+  "inject_remote": 1795761196.510233,
+  "inject_ack_remote": 1795761198.2210991
+ },
+ "result": {
+  "t0": 1795761198.2210991,
+  "base": 1795761198.2210991,
+  "window_end": 1795761318.243411,
+  "flags": [],
+  "addr": "192.168.2.19",
+  "nid_order": {
+   "ebd5216a795857d671baefc764cb5d1c0796b0541130591b7bb60ce9": 1795502861.052775,
+   "98dbb12119df6a39681d0f5c51ee4a2d7c37c4f092114efe1f82b783": 1795511381.417366,
+   "dd436a62cc7ba0a8315d0be33d24048995a0feb38e9371c29db4d6d0": 1795511426.709352,
+   "000bc34097ede73c99bc9f6dc79938be5b440eb1c62b382467b03e3f": 1795528285.558382,
+   "92a3be4351ecef176b36e9d7e1268d52a7ad82081d38a0846a331505": 1795585173.762531,
+   "0211477bdbaec836709713b22ddf22bb486d5f7920bd008b5a5522b2": 1795610813.862726,
+   "4d46da39c3c897d19a016ccec4a599c95ac643f5503fa297d3322a74": 1795614612.915096,
+   "167dc06299fc52735f9832bcd43099a95777de5cdb177978a18304f4": 1795748642.033017
+  },
+  "old_node_id": "167dc06299fc52735f9832bcd43099a95777de5cdb177978a18304f4",
+  "pre_pids": [
+   "4137187"
+  ],
+  "t_detect": null,
+  "t_detect_src": "",
+  "t_detect_cross": null,
+  "t_proc": null,
+  "new_pids": [],
+  "t_join": null,
+  "first_join_node_id": null,
+  "t_head_down": null,
+  "t_head_ready": null,
+  "gaps_worker": [],
+  "gaps_gcs": [],
+  "gaps_gcs_expected": [],
+  "cutoff": 180,
+  "gcs_unavailable": null,
+  "pool_rejoin": [],
+  "no_rejoin": true,
+  "new_node_id": "167dc06299fc52735f9832bcd43099a95777de5cdb177978a18304f4",
+  "t_stable": 1795761243.439338,
+  "t_stable_confirm": 1795761243.439338,
+  "stable_info": {
+   "n_readings": 45,
+   "max_gap": 0.0,
+   "window_start": 1795761198.439338,
+   "confirm_at": 1795761243.439338,
+   "node_id": "167dc06299fc52735f9832bcd43099a95777de5cdb177978a18304f4"
+  }
+ },
+ "chain": [],
+ "episodes_all": [],
+ "sampling_miss": {
+  "definition": "候选，P-0 冻结；事件=新 NodeID 短暂 Alive 区间（未达 45s 稳定）；检出=采样窗内既见升又见降；总体=逐事件漏判率均值",
+  "per_event": [],
+  "summary": {
+   "online_only": {
+    "1": {
+     "n_events": 0,
+     "overall_miss_rate": null
+    },
+    "5": {
+     "n_events": 0,
+     "overall_miss_rate": null
+    },
+    "15": {
+     "n_events": 0,
+     "overall_miss_rate": null
+    }
+   },
+   "nodeid_continuity": {
+    "1": {
+     "n_events": 0,
+     "overall_miss_rate": null
+    },
+    "5": {
+     "n_events": 0,
+     "overall_miss_rate": null
+    },
+    "15": {
+     "n_events": 0,
+     "overall_miss_rate": null
+    }
+   }
+  }
+ }
+}

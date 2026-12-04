@@ -1,0 +1,15 @@
+[Mon Nov 30 07:19:19 PM CST 2026] loop: raylet dead -> clean restart
+[2026-11-30 19:19:27,971 W 69034 69034] rpc_client.h:153: Failed to connect to GCS at address 192.168.2.11:6379 within 5 seconds.
+[2026-11-30 19:19:32,974 W 69034 69034] rpc_client.h:638: Failed to connect to the observability pubsub at address 192.168.2.11:6379 within 5 seconds.
+[2026-11-30 19:20:02,983 W 69034 69034] gcs_client.cc:210: Failed to get cluster ID from GCS server: TimedOut: Timed out while waiting for GCS to become available.
+[2026-11-30 19:20:08,989 W 69034 69034] rpc_client.h:153: Failed to connect to GCS at address 192.168.2.11:6379 within 5 seconds.
+[2026-11-30 19:20:13,992 W 69034 69034] rpc_client.h:638: Failed to connect to the observability pubsub at address 192.168.2.11:6379 within 5 seconds.
+[2026-11-30 19:20:44,001 W 69034 69034] gcs_client.cc:210: Failed to get cluster ID from GCS server: TimedOut: Timed out while waiting for GCS to become available.
+[2026-11-30 19:20:50,007 W 69034 69034] rpc_client.h:153: Failed to connect to GCS at address 192.168.2.11:6379 within 5 seconds.
+[2026-11-30 19:20:55,010 W 69034 69034] rpc_client.h:638: Failed to connect to the observability pubsub at address 192.168.2.11:6379 within 5 seconds.
+2026-11-30 19:19:22,964	INFO scripts.py:1234 -- [37mLocal node IP[39m: [1m192.168.2.20[22m
+2026-11-30 19:21:17,209	SUCC scripts.py:1250 -- [32m--------------------[39m
+2026-11-30 19:21:17,209	SUCC scripts.py:1251 -- [32mRay runtime started.[39m
+2026-11-30 19:21:17,209	SUCC scripts.py:1252 -- [32m--------------------[39m
+2026-11-30 19:21:17,209	INFO scripts.py:1254 -- To terminate the Ray runtime, run
+2026-11-30 19:21:17,209	INFO scripts.py:1255 -- [1m  ray stop[22m

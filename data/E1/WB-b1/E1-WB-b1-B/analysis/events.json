@@ -1,0 +1,154 @@
+{
+ "meta": {
+  "run_id": "E1-WB-b1-B",
+  "block_id": "WB-b1",
+  "experiment": "E1",
+  "condition": "B",
+  "supervisor": "W",
+  "worker_ip": "192.168.2.19",
+  "head_ip": "192.168.2.11",
+  "pre_epoch": "1795761428",
+  "t0_label": "inject_ack_remote",
+  "e1_obs": "120",
+  "e1_recobs": "240",
+  "e2_obs": "240",
+  "aborted": "0",
+  "force": "0"
+ },
+ "marks": {
+  "pre_start": 1795761428.411869,
+  "pre_done": 1795761430.1737213,
+  "inject_send": 1795761430.1863744,
+  "inject_done": 1795761430.458736,
+  "obs_done": 1795761550.476714,
+  "collect_start": 1795761550.4839654,
+  "collect_done": 1795761554.8455338,
+  "inject_remote": 1795761430.396601,
+  "inject_ack_remote": 1795761430.448447
+ },
+ "result": {
+  "t0": 1795761430.448447,
+  "base": 1795761430.448447,
+  "window_end": 1795761550.476714,
+  "flags": [],
+  "addr": "192.168.2.19",
+  "nid_order": {
+   "ebd5216a795857d671baefc764cb5d1c0796b0541130591b7bb60ce9": 1795502861.052775,
+   "98dbb12119df6a39681d0f5c51ee4a2d7c37c4f092114efe1f82b783": 1795511381.417366,
+   "dd436a62cc7ba0a8315d0be33d24048995a0feb38e9371c29db4d6d0": 1795511426.709352,
+   "000bc34097ede73c99bc9f6dc79938be5b440eb1c62b382467b03e3f": 1795528285.558382,
+   "92a3be4351ecef176b36e9d7e1268d52a7ad82081d38a0846a331505": 1795585173.762531,
+   "0211477bdbaec836709713b22ddf22bb486d5f7920bd008b5a5522b2": 1795610813.862726,
+   "4d46da39c3c897d19a016ccec4a599c95ac643f5503fa297d3322a74": 1795614612.915096,
+   "167dc06299fc52735f9832bcd43099a95777de5cdb177978a18304f4": 1795748642.033017,
+   "2902e088c51c0648d1f06a9bce54daa7a9a10e4b087885aafbfcc4f3": 1795761432.483047
+  },
+  "old_node_id": "167dc06299fc52735f9832bcd43099a95777de5cdb177978a18304f4",
+  "pre_pids": [
+   "4137187"
+  ],
+  "t_detect": null,
+  "t_detect_src": "",
+  "t_detect_cross": null,
+  "t_proc": 1795761431.3807392,
+  "new_pids": [
+   "135856"
+  ],
+  "t_join": 1795761432.483047,
+  "first_join_node_id": "2902e088c51c0648d1f06a9bce54daa7a9a10e4b087885aafbfcc4f3",
+  "t_head_down": null,
+  "t_head_ready": null,
+  "gaps_worker": [],
+  "gaps_gcs": [],
+  "gaps_gcs_expected": [],
+  "cutoff": 180,
+  "gcs_unavailable": null,
+  "pool_rejoin": [],
+  "no_rejoin": false,
+  "new_node_id": "2902e088c51c0648d1f06a9bce54daa7a9a10e4b087885aafbfcc4f3",
+  "t_stable": 1795761477.483047,
+  "t_stable_confirm": 1795761477.483047,
+  "stable_info": {
+   "n_readings": 45,
+   "max_gap": 0.0,
+   "window_start": 1795761432.483047,
+   "confirm_at": 1795761477.483047,
+   "node_id": "2902e088c51c0648d1f06a9bce54daa7a9a10e4b087885aafbfcc4f3"
+  }
+ },
+ "chain": [
+  {
+   "t": 1795761430.482245,
+   "src": "gcs",
+   "type": "alive_flip",
+   "detail": "(True, '167dc06299fc52735f9832bcd43099a95777de5cdb177978a18304f4') -> (False, '167dc06299fc52735f9832bcd43099a95777de5cdb177978a18304f4')"
+  },
+  {
+   "t": 1795761431.3807392,
+   "src": "sampler",
+   "type": "pid_exit",
+   "detail": [
+    "4137187"
+   ]
+  },
+  {
+   "t": 1795761431.3807392,
+   "src": "sampler",
+   "type": "pid_new",
+   "detail": [
+    "135856"
+   ]
+  },
+  {
+   "t": 1795761432.483047,
+   "src": "gcs",
+   "type": "alive_flip",
+   "detail": "(False, '167dc06299fc52735f9832bcd43099a95777de5cdb177978a18304f4') -> (True, '2902e088c51c0648d1f06a9bce54daa7a9a10e4b087885aafbfcc4f3')"
+  }
+ ],
+ "episodes_all": [
+  {
+   "nid": "2902e088c51c0648d1f06a9bce54daa7a9a10e4b087885aafbfcc4f3",
+   "start": 1795761432.483047,
+   "last_alive": 1795761549.510802,
+   "end": null,
+   "cycle": 1,
+   "alive_span": 117.028,
+   "is_stable_episode": true
+  }
+ ],
+ "sampling_miss": {
+  "definition": "候选，P-0 冻结；事件=新 NodeID 短暂 Alive 区间（未达 45s 稳定）；检出=采样窗内既见升又见降；总体=逐事件漏判率均值",
+  "per_event": [],
+  "summary": {
+   "online_only": {
+    "1": {
+     "n_events": 0,
+     "overall_miss_rate": null
+    },
+    "5": {
+     "n_events": 0,
+     "overall_miss_rate": null
+    },
+    "15": {
+     "n_events": 0,
+     "overall_miss_rate": null
+    }
+   },
+   "nodeid_continuity": {
+    "1": {
+     "n_events": 0,
+     "overall_miss_rate": null
+    },
+    "5": {
+     "n_events": 0,
+     "overall_miss_rate": null
+    },
+    "15": {
+     "n_events": 0,
+     "overall_miss_rate": null
+    }
+   }
+  }
+ }
+}

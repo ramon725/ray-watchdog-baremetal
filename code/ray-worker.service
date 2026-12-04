@@ -1,0 +1,29 @@
+# /etc/systemd/system/ray-worker.service
+
+[Unit]
+
+Description=Ray Worker Watchdog
+
+After=network-online.target
+
+Wants=network-online.target
+
+
+
+[Service]
+
+Type=simple
+
+User=dhadmin
+
+ExecStart=/usr/local/bin/ray-worker-watchdog.sh
+
+Restart=always
+
+RestartSec=5
+
+
+
+[Install]
+
+WantedBy=multi-user.target

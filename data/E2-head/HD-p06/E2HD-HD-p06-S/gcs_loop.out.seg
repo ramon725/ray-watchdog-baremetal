@@ -1,0 +1,3 @@
+[2026-11-30 16:10:43,677 E 2153170 2154030] rpc_client.h:204: Failed to connect to GCS within 5 seconds. GCS may have been killed. It's either GCS is terminated by `ray stop` or is killed unexpectedly. If it is killed unexpectedly, see the log file gcs_server.out. https://docs.ray.io/en/master/ray-observability/user-guides/configure-logging.html#logging-directory-structure. The program will terminate.
+1796026243.685570920 loop: gcs_poller.py exited rc=1; restart in 1s
+1796026244.690925762 loop: start gcs_poller.py out=/tmp/e_gcs_events.csv

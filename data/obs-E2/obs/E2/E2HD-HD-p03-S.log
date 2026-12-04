@@ -1,0 +1,14 @@
+== E2-SCHEME E2HD-HD-p03-S ip=192.168.2.20 want=S obs=10min 2026-11-30T09:08:20Z ==
+active
+inactive
+SCHEME_ALREADY S
+e01af789a0bfea1a5e56446ce002befd8b9fea15a480bc2e067ef5f7d90e230d  /etc/systemd/system/ray-worker-baseline.service
+active
+inactive
+S_VERIFY_OK
+POOL_OK 1796029701.502218383
+SETTLE 45 s
+===MARK obs_begin 1796029746.967979397
+===MARK obs_end 1796030346.986346614
+OBS_SUMMARY label=E2HD-HD-p03-S ip=192.168.2.20 scheme=S dur_s=600.017 watchdog_loop_new=0 worker_bytes_delta=35658 unit_restart_markers=0
+== OBS_DONE E2HD-HD-p03-S ==

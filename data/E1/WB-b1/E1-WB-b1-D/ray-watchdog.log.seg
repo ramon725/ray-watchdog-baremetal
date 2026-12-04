@@ -1,0 +1,28 @@
+[2026年 11月 27日 星期五 14:41:03 CST] init: raylet absent -> start
+2026-11-27 14:41:03,872	INFO scripts.py:1234 -- [37mLocal node IP[39m: [1m192.168.2.19[22m
+2026-11-27 14:41:05,062	SUCC scripts.py:1250 -- [32m--------------------[39m
+2026-11-27 14:41:05,062	SUCC scripts.py:1251 -- [32mRay runtime started.[39m
+2026-11-27 14:41:05,062	SUCC scripts.py:1252 -- [32m--------------------[39m
+2026-11-27 14:41:05,062	INFO scripts.py:1254 -- To terminate the Ray runtime, run
+2026-11-27 14:41:05,062	INFO scripts.py:1255 -- [1m  ray stop[22m
+[2026年 11月 27日 星期五 14:41:35 CST] loop: raylet dead -> clean restart
+2026-11-27 14:41:38,771	INFO scripts.py:1234 -- [37mLocal node IP[39m: [1m192.168.2.19[22m
+2026-11-27 14:41:39,960	SUCC scripts.py:1250 -- [32m--------------------[39m
+2026-11-27 14:41:39,961	SUCC scripts.py:1251 -- [32mRay runtime started.[39m
+2026-11-27 14:41:39,961	SUCC scripts.py:1252 -- [32m--------------------[39m
+2026-11-27 14:41:39,961	INFO scripts.py:1254 -- To terminate the Ray runtime, run
+2026-11-27 14:41:39,961	INFO scripts.py:1255 -- [1m  ray stop[22m
+[2026年 11月 27日 星期五 14:42:10 CST] loop: raylet dead -> clean restart
+2026-11-27 14:42:13,695	INFO scripts.py:1234 -- [37mLocal node IP[39m: [1m192.168.2.19[22m
+2026-11-27 14:42:14,885	SUCC scripts.py:1250 -- [32m--------------------[39m
+2026-11-27 14:42:14,886	SUCC scripts.py:1251 -- [32mRay runtime started.[39m
+2026-11-27 14:42:14,886	SUCC scripts.py:1252 -- [32m--------------------[39m
+2026-11-27 14:42:14,886	INFO scripts.py:1254 -- To terminate the Ray runtime, run
+2026-11-27 14:42:14,886	INFO scripts.py:1255 -- [1m  ray stop[22m
+[2026年 11月 27日 星期五 14:42:45 CST] loop: raylet dead -> clean restart
+2026-11-27 14:42:48,614	INFO scripts.py:1234 -- [37mLocal node IP[39m: [1m192.168.2.19[22m
+2026-11-27 14:42:49,804	SUCC scripts.py:1250 -- [32m--------------------[39m
+2026-11-27 14:42:49,804	SUCC scripts.py:1251 -- [32mRay runtime started.[39m
+2026-11-27 14:42:49,805	SUCC scripts.py:1252 -- [32m--------------------[39m
+2026-11-27 14:42:49,805	INFO scripts.py:1254 -- To terminate the Ray runtime, run
+2026-11-27 14:42:49,805	INFO scripts.py:1255 -- [1m  ray stop[22m

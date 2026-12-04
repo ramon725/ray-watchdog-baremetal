@@ -1,0 +1,74 @@
+ssh dhadmin@192.168.2.19 "sudo -n true 2>/dev/null && echo NOPASSWD || echo NEED_PASSWORD"
+sed -i 's/\r$//' scripts/run_batch.sh scripts/pack_incremental.sh
+bash -n scripts/run_batch.sh && bash -n scripts/pack_incremental.sh && echo SYNTAX_OK
+chmod +x scripts/run_batch.sh scripts/pack_incremental.sh
+sha256sum scripts/run_batch.sh scripts/pack_incremental.sh
+tail -n +2 随机排列表.csv | tr -d '\r' | wc -l
+== 192.168.2.11 ==
+1290782 ray::DashboardAgent
+1290784 ray::RuntimeEnvAgent
+THEMVERSE_NONE
+LLM_NONE
+== 192.168.2.12 ==
+3942450 ray::DashboardAgent
+3942452 ray::RuntimeEnvAgent
+THEMVERSE_NONE
+LLM_NONE
+== 192.168.2.13 ==
+667904 ray::DashboardAgent
+667906 ray::RuntimeEnvAgent
+THEMVERSE_NONE
+LLM_NONE
+== 192.168.2.14 ==
+2841702 ray::DashboardAgent
+2841704 ray::RuntimeEnvAgent
+THEMVERSE_NONE
+LLM_NONE
+== 192.168.2.15 ==
+3191819 ray::DashboardAgent
+3191821 ray::RuntimeEnvAgent
+THEMVERSE_NONE
+LLM_NONE
+== 192.168.2.16 ==
+2817124 ray::DashboardAgent
+2817126 ray::RuntimeEnvAgent
+THEMVERSE_NONE
+LLM_NONE
+== 192.168.2.17 ==
+2827214 ray::DashboardAgent
+2827216 ray::RuntimeEnvAgent
+THEMVERSE_NONE
+LLM_NONE
+== 192.168.2.18 ==
+2814891 ray::DashboardAgent
+2814893 ray::RuntimeEnvAgent
+THEMVERSE_NONE
+LLM_NONE
+== 192.168.2.19 ==
+4137232 ray::DashboardAgent
+4137234 ray::RuntimeEnvAgent
+THEMVERSE_NONE
+LLM_NONE
+== 192.168.2.20 ==
+4143022 ray::DashboardAgent
+4143024 ray::RuntimeEnvAgent
+THEMVERSE_NONE
+4710 /usr/local/bin/ollama serve
+== head ray job list ==
+2026-11-27 13:48:40,729 INFO cli.py:42 -- Job submission server address: `http://192.168.2.11:8265`
+2026-11-27 13:48:40,732 INFO cli.py:600 -- [JobDetails(type=<JobType.DRIVER: 'DRIVER'>, job_id='01000000', submission_id=None, driver_info=DriverInfo(id='01000000', node_ip_address='192.168.2.11', pid='1289603'), status=<JobStatus.SUCCEEDED: 'SUCCEEDED'>, entrypoint='/home/dhadmin/ray-cluster/.venv/bin/python /tmp/gcs_poller.py /tmp/e_gcs_events.csv', message=None, error_type=None, start_time=1795748640027, end_time=1795748978365, metadata={}, runtime_env={}, driver_agent_http_address=None, driver_node_id=None, driver_exit_code=None),
+ JobDetails(type=<JobType.DRIVER: 'DRIVER'>, job_id='02000000', submission_id=None, driver_info=DriverInfo(id='02000000', node_ip_address='192.168.2.11', pid='1292025'), status=<JobStatus.RUNNING: 'RUNNING'>, entrypoint='/home/dhadmin/ray-cluster/.venv/bin/python /tmp/gcs_poller.py /tmp/e_gcs_events.csv', message=None, error_type=None, start_time=1795748979643, end_time=0, metadata={}, runtime_env={}, driver_agent_http_address=None, driver_node_id=None, driver_exit_code=None)]
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p2  937G  117G  774G  14% /
+tmpfs            16G   44M   16G   1% /tmp
+989M    /home/dhadmin/cc-exp-20261122/data
+/usr/bin/xz
+xz (XZ Utils) 5.8.3
+liblzma 5.8.3
+NOPASSWD
+SYNTAX_OK
+0c88efb3fde179bf4d6af7670b268c924f696b4b4a7524ac9cf0cc3484206e4b  scripts/run_batch.sh
+550aa30ab064924c6adb1adccef576b9e541e4339a8b6f5989faf96287cdc5c3  scripts/pack_incremental.sh
+tail: cannot open '随机排列表.csv' for reading: No such file or directory
+0
+dhadmin@shnu-dhlab002:~/cc-exp-20261122$
